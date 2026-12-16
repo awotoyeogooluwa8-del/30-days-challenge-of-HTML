@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<body>
+<head>
+    <style>
+    body{
+        font-family: Arial, sans-sarif;
+        background-color: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height:100vh;
+        margin: 0;
+
+    }
+
+     form{
+        background-color: #f0f2f5;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        width: 300px;
+
+     }
+      label{
+        font-weight:bold;
+        color:#333
+
+      }
+    input{
+        width: 100%
+        padding: 10px;
+        background-color: #0056b3;
+
+    }
+    h2{
+        text-align: center;
+        color: #333;
+        margin-top: 0;
+
+    }
+    button{
+        width: 100%;
+        padding: 12px;
+        background-color: #0056b3;
+        color:#f0f2f5;
+        border: none;
+        border-radius:5px;
+        font-size: 16px;
+        cursor: pointer;
+
+    }
+    button:hover{
+        background-color:#004494;
+    }
+
+      </style>
+</head>
+    <h2>Enter Your Name</h2>
+    <form action="https://httpbin.org/post"method="post"
+    <label>Name:</label><br>
+    <input type="text" name="username"><br><br>
+    
+    <label>Email:</label><br>
+    <input type="email" name="useremail"><br><br>
+    
+    <label>Password:</label><br>
+    <input type="password" name="userpassword"><br><br>
+    <label>Gender:</label><br><br>
+    <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Family</option>
+        <option>Other</option>
+    </select><br><br>
+
+    <button type="submit">Sign Up</button>
+
+
+    </form>
+
+</body>
+</html>
+
