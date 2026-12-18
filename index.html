@@ -5,21 +5,62 @@
         <meta name="viewpoint" content="width=device-width, initial-scale=1.0"
         <meta name="description" content="My Cv"
         <title>My Cv</title>
+
+        <style>
+            body{
+background-color: white;
+            }
+            h1,h2,h3{
+                color:#0b2a6b
+            }
+        
+        .card{
+            background-color: lightblue;
+        }
+        #main-title{
+            text-transform: uppercase;
+        }
+        nav a{
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: #0b2a6b;
+        }
+        .card{
+            padding:20px;
+             margin-bottom: 20px; 
+             border-radius: 12px;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+        }
+        .section{
+           box-shadow: 20px;
+           color:cadetblue
+           
+           
+        }
+        .border{
+            border-radius: 1px;
+        }
+
+        </style>
+        
     </head>
     <body>
         <header>
-            <h1>My Official CV</h1>
+            <h1 id="main-title">My Official CV</h1>
         </header>
         <nav>
 
             <a href="index.html">Home</a>
             <a href="pages/education.html">Education</a>
-            <a href="pages/contact.html">contact</a>
+            <a href="pages/contact.html">Contact</a>
             </nav>
             <main>
                 <section id="about">
                     <h3>About Myself</h3>
-                    <p>My name is Awotoye Ogooluwa,i am passionate about learning tech and that is why i got started with ts academy.<br>I have always had it in mind that i want to be sucessful in any area i chose in my lif.<br>I am still in the process of learning and building online.<br>I am just a student whonis striving to get what is right done at the right time. </p>
+                    <p>My name is Awotoye Ogooluwa,i am passionate about learning tech and that is why i got started with ts academy.<br>I have always had it in mind that i want to be sucessful in any area i chose in my life.<br>I am still in the process of learning and building online.<br>I am just a student who is striving to get what is right done at the right time. </p>
                     <figure>
                         <img src="images/portfolio.jpg" alt="Photo of Myself" width="300">
                         <figcaption>Myself</figcaption>
@@ -52,10 +93,19 @@
                     <li>Owning a Company i have a vision for</li>
                    </ol>
                 </section>
+                <section id="about" class="card">
+
+                </section>
+
+                 <section id="skills" class="card">
+
+                 </section>
+
+            </main>
                 <footer>
                     <p><a href="#top">To the Top</a></p>
                 </footer>
-            </main>
+            
         
     </body>
 </html>

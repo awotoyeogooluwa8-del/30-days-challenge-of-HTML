@@ -1,0 +1,53 @@
+body{
+    background-color: lightblue;
+}
+h1{
+    color:darkblue;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+p{
+    color:green;
+    font-size:20px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid darkblue;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+h2{
+    color:green;
+
+}
+.card{
+    color: purple;
+}
+
+
+body{
+    color:darkred;     
+    font-family: Arial,sans-serif;
+    border:2px solid black;
+    font-size:16px;
+    line-height: 1.6;
+}
+h1,h2,h3{
+    font-family:Georgia,  serif;
+}
+.card h2{
+    text-transform: uppercase;
+}
+.card{
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+/* specifically scores of 5 selectors
+body= 0,0,0,1
+h1,h2=0,0,0,1
+p=0,0,0,1
+.card h2=0,0,1,1
+h1,h2,h3=0,0,0,1
+
+*/
